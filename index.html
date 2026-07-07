@@ -1,0 +1,1038 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="format-detection" content="telephone=no">
+  <title>株式会社No.1｜ファクタリング</title>
+  <meta name="description" content="請求書の即日高額買取なら株式会社No.1のファクタリング">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"> 
+<!--AC用-->
+  <script>
+    window.acs_cbs = window.acs_cbs || [];
+    (function acsKeep(){
+      var PK = "p";
+      var IMK = "im";
+      var LKEYS = {cid : ["cid", "CL_", "ACT_"], plid : ["plid", "PL_", "APT_"]};
+      var DKEYS = ["plid", "msi"];
+      var PDIR = "./";
+      var durl = "https://kusawake.biz/api/direct";
+      function saveCookies(data){ 
+        var p = data[PK]; 
+        var out = Object.keys(LKEYS).reduce(function(ret, k){ if(k in data && data[k]) ret[k] = data[k]; return ret; }, {}); 
+        if(!p || !Object.keys(out).length) return;
+        var purl = PDIR + "lptag.php?p=" + p; 
+        Object.keys(out).forEach(function(k){ purl += "&" + LKEYS[k][0] + "=" + out[k]; localStorage.setItem(LKEYS[k][1] + p, out[k]); });
+        var xhr = new XMLHttpRequest(); 
+        var args = "; expires=" + new Date(new Date().getTime() + 63072000000).toUTCString() + "; path=/; SameSite=None; Secure"; 
+        xhr.open("GET", purl);
+        xhr.onloadend = function(){ 
+          if(xhr.status === 200 && xhr.response === ""){ window.acs_cbs.forEach(function(cb){ cb(); }); return; } 
+          Object.keys(out).forEach(function(k){ document.cookie = LKEYS[k][1] + p + "=" + decodeURIComponent(out[k]) + args; if(LKEYS[k][2]) document.cookie = LKEYS[k][2] + p + "=js" + args; }); 
+          window.acs_cbs.forEach(function(cb){ cb(); }); 
+        }; 
+        xhr.send(); 
+      }
+      var data = location.search.substring(1).split("&").reduce(function(ret, s){ var kv = s.split("="); if(kv[1]) ret[kv[0]] = kv[1]; return ret; }, {}); 
+      if(!(IMK in data)){ saveCookies(data); return; }
+      durl += "?im=" + data[IMK] + "&navi=" + performance.navigation.type + "&_ref=" + encodeURIComponent(document.referrer); 
+      DKEYS.forEach(function(k){ if(!(k in data)) return; durl += "&" + k + "=" + data[k]; });
+      var xhr = new XMLHttpRequest(); 
+      xhr.open("GET", durl); 
+      function merge(a, b){ return Object.keys(LKEYS).reduce(function(ret, k){ if(k in b && !(k in a)) ret[k] = b[k]; return ret; }, a); }
+      xhr.onloadend = function(){ if(xhr.status !== 200) return; try{ var xhr_data = JSON.parse(xhr.responseText); if(PK != "p"){ xhr_data[PK] = xhr_data["p"]; } saveCookies(merge(xhr_data, data)); }catch(_){ } }; 
+      xhr.send(); 
+    })();
+  </script>
+
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PCCJPN3J');</script>
+
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer2'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer2','GTM-KRKP7K8');</script>
+
+  <script>
+    (function(PID){
+      var script = document.createElement("script");
+      script.src = "https://tracking.sitest.jp/tag?p=" + PID + "&u=" + encodeURIComponent(location.origin + location.pathname + location.search);
+      script.async = true;
+      document.head.appendChild(script);
+    })("p6a311f64da80b");
+  </script>
+<!--AC用-->
+</head>
+<body>
+<!-- AC用Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PCCJPN3J"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KRKP7K8"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+  <header class="site-header">
+    <div class="site-header__inner l-container">
+      <a class="site-header__logo" href="#" aria-label="株式会社No.1 トップへ">
+        <img src="./assets/logo.png" alt="株式会社No.1">
+      </a>
+
+      <div class="site-header__actions">
+        <!-- <a class="site-header__tel" href="tel:0120700339">
+          <span class="site-header__tel-icon" aria-hidden="true"><img src="./assets/call.png" alt="電話アイコン"></span>
+          <span class="site-header__tel-text">
+            <strong>0120-700-339</strong>
+            <small>平日9〜19時 無料相談</small>
+          </span>
+        </a> -->
+
+        <a class="c-header-cta" href="#form">
+          <span>無料査定はこちら</span>
+          <span class="c-header-cta__arrow" aria-hidden="true"></span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__inner l-container">
+        <h1 id="hero-title" class="hero__copy">
+          <img src="./assets/fv-copy.png" alt="事業の成長を止めない、次世代ファクタリング。請求書の即日高額買取ならNo.1のファクタリング。" width="1067" height="372">
+        </h1>
+
+        <div class="hero__points">
+          <picture>
+            <source media="(max-width: 767px)" srcset="./assets/fv-sp-points.png">
+            <img src="./assets/fv-points.png" alt="最短入金30分、最低手数料0.5%から、審査通過率実績95%。" width="1049" height="349">
+          </picture>
+        </div>
+
+        <div class="hero__person" aria-hidden="true">
+          <img src="./assets/fv-man.png" alt="" width="781" height="1372">
+        </div>
+      </div>
+    </section>
+
+    <section class="campaign" aria-labelledby="campaign-title">
+      <div class="campaign__inner l-container">
+        <div class="campaign__label" id="campaign-title">
+          法人様限定！<br class="u-sp-only">今だけの特別優遇キャンペーン
+        </div>
+
+        <p class="campaign__benefit">
+          <span>初回買取手数料<strong>50%割引</strong></span>
+          <span class="campaign__amp">＆</span>
+          <span>他社より<strong>高額買取</strong>保証</span>
+        </p>
+
+        <a class="c-main-cta" href="#form">
+          <span class="c-main-cta__badge">簡単<br><strong>30秒</strong></span>
+          <span class="c-main-cta__text">無料査定はこちら</span>
+          <span class="c-main-cta__arrow" aria-hidden="true"></span>
+        </a>
+
+        <p class="campaign__note">※査定・審査・相談はすべて無料。手数料は買取成立時のみ。</p>
+      </div>
+    </section>
+
+    <!-- Trouble -->
+    <section class="trouble">
+      <div class="trouble__inner l-container">
+        <p class="trouble__en" aria-hidden="true">TROUBLE</p>
+
+        <h2 class="trouble__title">
+          このような<span>資金繰りのお悩み</span><br>
+          私たちが迅速に解消いたします
+        </h2>
+
+        <div class="trouble__content">
+          <ul class="trouble__list">
+            <li class="trouble__item">
+              <img class="trouble__check" src="./assets/checkmark.png" alt="" width="44" height="44">
+              <p>売掛金はあるのにキャッシュが回らない・・</p>
+            </li>
+
+            <li class="trouble__item">
+              <img class="trouble__check" src="./assets/checkmark.png" alt="" width="44" height="44">
+              <p>今すぐ資金が必要なのに融資の審査に落ちた・・</p>
+            </li>
+
+            <li class="trouble__item">
+              <img class="trouble__check" src="./assets/checkmark.png" alt="" width="44" height="44">
+              <p>取引先に知られず資金調達したい・・</p>
+            </li>
+          </ul>
+
+          <div class="trouble__man">
+            <img
+              src="./assets/trouble-man.png"
+              alt="資金繰りについて悩むビジネスマン"
+              width="388"
+              height="760"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reason -->
+    <section class="reason">
+      <div class="reason__inner l-container">
+        <p class="reason__en" aria-hidden="true">REASON</p>
+
+        <div class="reason__heading">
+          <h2 class="reason__title">
+            <img
+              class="reason__logo-mark"
+              src="./assets/logomark.png"
+              alt=""
+              width="64"
+              height="40"
+            >
+
+            <span class="reason__brand">No.1</span>
+
+            <span class="reason__title-text">が選ばれる理由</span>
+          </h2>
+
+          <p class="reason__lead">
+            ビジネスを成長させる確かなメリットを提供します
+          </p>
+        </div>
+
+        <div class="reason__list">
+          <article class="reason-card">
+            <span class="reason-card__number">01</span>
+
+            <h3 class="reason-card__title">
+              最短<span>30分</span>お振込み
+            </h3>
+
+            <div class="reason-card__image">
+              <img
+                src="./assets/reason-01.png"
+                alt=""
+                width="135"
+                height="147"
+              >
+            </div>
+
+            <p class="reason-card__text">
+              オンライン完結で<br>
+              シームレス
+            </p>
+          </article>
+
+          <article class="reason-card">
+            <span class="reason-card__number">02</span>
+
+            <h3 class="reason-card__title">
+              必要書類は<span>2種類</span>のみ
+            </h3>
+
+            <div class="reason-card__image reason-card__image--wide">
+              <img
+                src="./assets/reason-02.png"
+                alt=""
+                width="237"
+                height="138"
+              >
+            </div>
+
+            <p class="reason-card__text">
+              ✓請求書<br>
+              ✓通帳コピー
+            </p>
+          </article>
+
+          <article class="reason-card">
+            <span class="reason-card__number">03</span>
+
+            <h3 class="reason-card__title">
+              審査通過率<span>95%</span>
+            </h3>
+
+            <div class="reason-card__image">
+              <img
+                src="./assets/reason-03.png"
+                alt=""
+                width="109"
+                height="101"
+              >
+            </div>
+
+            <p class="reason-card__text">
+              完全独自審査
+            </p>
+          </article>
+
+          <article class="reason-card">
+            <span class="reason-card__number">04</span>
+
+            <h3 class="reason-card__title">
+              手数料<span>0.5%〜</span>
+            </h3>
+
+            <div class="reason-card__image">
+              <img
+                src="./assets/reason-04.png"
+                alt=""
+                width="136"
+                height="165"
+              >
+            </div>
+
+            <p class="reason-card__text">
+              業界最安水準
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="cta-section__inner l-container">
+        <p class="cta-section__lead">
+          まずは、いくら調達できるかを査定しましょう！<br>
+          審査・相談は完全無料！
+        </p>
+
+        <a class="c-main-cta cta-section__button" href="#form">
+          <span class="c-main-cta__badge">
+            簡単<br>
+            <strong>30秒</strong>
+          </span>
+
+          <span class="c-main-cta__text">
+            無料査定はこちら
+          </span>
+
+          <span class="c-main-cta__arrow" aria-hidden="true"></span>
+        </a>
+
+        <p class="cta-section__note">
+          ※査定・審査・相談はすべて無料。手数料は買取成立時のみ。
+        </p>
+      </div>
+    </section>
+
+
+    <!-- Comparison -->
+    <section class="comparison">
+      <div class="comparison__inner l-container">
+        <p class="comparison__en" aria-hidden="true">
+          COMPARISON
+        </p>
+
+        <h2 class="comparison__title">
+          他社・銀行融資との<br>
+          <span>比較表</span>
+        </h2>
+
+        <div class="comparison__scroll-hint" aria-hidden="true">
+          <span>横にスクロールできます</span>
+          <span class="comparison__scroll-arrow">→</span>
+        </div>
+
+        <div
+          class="comparison__scroll"
+          tabindex="0"
+          role="region"
+          aria-label="他社・銀行融資との比較表。横にスクロールできます"
+        >
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th class="comparison-table__item-head">
+                  比較項目
+                </th>
+
+                <th class="comparison-table__no1-head">
+                  <span class="comparison-table__brand">
+                    <img
+                      src="./assets/logomark-wh.png"
+                      alt=""
+                      width="42"
+                      height="28"
+                    >
+                    <span>No.1</span>
+                  </span>
+                </th>
+
+                <th>
+                  他社ファクタリング
+                </th>
+
+                <th>
+                  銀行融資
+                </th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <th scope="row">
+                  入金スピード
+                </th>
+
+                <td class="comparison-table__no1">
+                  <strong>最短30分</strong>
+                  <span class="comparison-table__badge">
+                    業界最高水準
+                  </span>
+                </td>
+
+                <td>
+                  1〜3日
+                </td>
+
+                <td>
+                  1〜3ヶ月
+                </td>
+              </tr>
+
+              <tr>
+                <th scope="row">
+                  手数料
+                </th>
+
+                <td class="comparison-table__no1">
+                  <strong>0.5%〜</strong>
+                </td>
+
+                <td>
+                  5〜20%
+                </td>
+
+                <td>
+                  2%〜＋諸費
+                </td>
+              </tr>
+
+              <tr>
+                <th scope="row">
+                  必要書類
+                </th>
+
+                <td class="comparison-table__no1">
+                  <strong>2点</strong>
+                  <span class="comparison-table__badge">
+                    最小限
+                  </span>
+                </td>
+
+                <td>
+                  3〜5点
+                </td>
+
+                <td>
+                  10点以上
+                </td>
+              </tr>
+
+              <tr>
+                <th scope="row">
+                  赤字・他社落ち
+                </th>
+
+                <td class="comparison-table__no1">
+                  <strong class="comparison-table__welcome">
+                    <span class="comparison-table__check" aria-hidden="true"></span>
+                    歓迎
+                  </strong>
+                </td>
+
+                <td>
+                  条件あり
+                </td>
+
+                <td>
+                  困難
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about">
+      <div class="about__inner l-container">
+        <p class="about__en" aria-hidden="true">ABOUT</p>
+
+        <div class="about__heading">
+          <p class="about__label">新しい資金調達法</p>
+
+          <h2 class="about__title">
+            ファクタリングとは
+          </h2>
+
+          <p class="about__lead">
+            貴社が保有する「売掛債権（請求書）」をファクタリング会社が買い取り、<br>
+            本来の入金期日よりも前に現金化する仕組みです。
+          </p>
+        </div>
+
+        <div class="about__image">
+          <picture>
+            <source media="(max-width: 980px)" srcset="./assets/about-sp-image.png">
+            <img src="./assets/about-image.png" alt="ファクタリングの仕組み" width="1000" height="374">
+          </picture>
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- Flow -->
+    <section class="flow">
+      <div class="flow__inner l-container">
+        <p class="flow__en" aria-hidden="true">FLOW</p>
+
+        <div class="flow__heading">
+          <h2 class="flow__title">
+            資金化までの<span>流れ</span>
+          </h2>
+
+          <p class="flow__lead">
+            お申し込みから資金調達まで、すべてオンラインでスピーディーに完結します。
+          </p>
+        </div>
+
+        <ol class="flow__list">
+          <li class="flow-item">
+            <div class="flow-item__circle">
+              <span class="flow-item__number">1</span>
+              <img class="flow-item__icon" src="./assets/flow-01.png" alt="">
+            </div>
+
+            <div class="flow-item__body">
+              <h3 class="flow-item__title">
+                無料査定・<br class="u-pc-only">
+                お申し込み
+              </h3>
+
+              <p class="flow-item__text">
+                スマホ・PCからフォームに<br class="u-pc-only">
+                入力。最短30秒で完了<br class="u-pc-only">
+                します。
+              </p>
+            </div>
+          </li>
+
+          <li class="flow-item">
+            <div class="flow-item__circle">
+              <span class="flow-item__number">2</span>
+              <img class="flow-item__icon" src="./assets/flow-02.png" alt="">
+            </div>
+
+            <div class="flow-item__body">
+              <h3 class="flow-item__title">
+                必要書類の<br class="u-pc-only">
+                ご提出
+              </h3>
+
+              <p class="flow-item__text">
+                「請求書」「通帳コピー」<br class="u-pc-only">
+                などをオンラインで<br class="u-pc-only">
+                ご提出いただきます。
+              </p>
+            </div>
+          </li>
+
+          <li class="flow-item">
+            <div class="flow-item__circle">
+              <span class="flow-item__number">3</span>
+              <img class="flow-item__icon" src="./assets/flow-03.png" alt="">
+            </div>
+
+            <div class="flow-item__body">
+              <h3 class="flow-item__title">
+                スピード審査・<br class="u-pc-only">
+                条件提示
+              </h3>
+
+              <p class="flow-item__text">
+                最短15分で審査を完了し、<br class="u-pc-only">
+                手数料や買取金額を<br class="u-pc-only">
+                ご提示します。
+              </p>
+            </div>
+          </li>
+
+          <li class="flow-item flow-item--last">
+            <div class="flow-item__circle">
+              <span class="flow-item__number">4</span>
+              <img class="flow-item__icon" src="./assets/flow-04.png" alt="">
+            </div>
+
+            <div class="flow-item__body">
+              <h3 class="flow-item__title">
+                電子契約・<br class="u-pc-only">
+                即時ご入金
+              </h3>
+
+              <p class="flow-item__text">
+                クラウドサイン等での<br class="u-pc-only">
+                契約完了後、最短30分で<br class="u-pc-only">
+                お振込みします。
+              </p>
+            </div>
+          </li>
+        </ol>
+
+        <a class="flow__button" href="#form">
+          <span>今すぐ査定へ進む</span>
+          <span class="flow__button-arrow" aria-hidden="true"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Voice -->
+    <section class="voice">
+      <div class="voice__heading">
+        <p class="voice__en" aria-hidden="true">VOICE</p>
+
+        <h2 class="voice__title">
+          利用者の声
+        </h2>
+      </div>
+
+      <div class="voice__body">
+        <div class="voice__inner l-container">
+          <div class="voice__list">
+
+            <article class="voice-card">
+              <div class="voice-card__profile">
+                <div class="voice-card__initial">
+                  MK
+                </div>
+
+                <p class="voice-card__job">
+                  建設業/東京都
+                </p>
+
+                <p class="voice-card__tag">
+                  他社落ちからの利用
+                </p>
+              </div>
+
+              <div class="voice-card__content">
+                <p class="voice-card__stars" aria-label="5つ星">
+                  ★★★★★
+                </p>
+
+                <span class="voice-card__quote" aria-hidden="true">“</span>
+
+                <p class="voice-card__text">
+                  他の2社に断られた後に、No.1に相談したら、<strong>当日中に審査が通り翌朝には振込</strong>されていました。
+                </p>
+              </div>
+            </article>
+
+            <article class="voice-card">
+              <div class="voice-card__profile">
+                <div class="voice-card__initial">
+                  TH
+                </div>
+
+                <p class="voice-card__job">
+                  建設業/愛知県
+                </p>
+
+                <p class="voice-card__tag">
+                  初利用
+                </p>
+              </div>
+
+              <div class="voice-card__content">
+                <p class="voice-card__stars" aria-label="5つ星">
+                  ★★★★★
+                </p>
+
+                <span class="voice-card__quote" aria-hidden="true">“</span>
+
+                <p class="voice-card__text">
+                  急な材料費の高騰でキャッシュが厳しくなり利用。売掛先の信用力が高かったため、<strong>1.5%という格安の手数料で即日調達</strong>できました。
+                </p>
+              </div>
+            </article>
+
+            <article class="voice-card">
+              <div class="voice-card__profile">
+                <div class="voice-card__initial">
+                  SN
+                </div>
+
+                <p class="voice-card__job">
+                  IT・システム開発/福岡県
+                </p>
+
+                <p class="voice-card__tag">
+                  他社からの乗り換え
+                </p>
+              </div>
+
+              <div class="voice-card__content">
+                <p class="voice-card__stars" aria-label="5つ星">
+                  ★★★★★
+                </p>
+
+                <span class="voice-card__quote" aria-hidden="true">“</span>
+
+                <p class="voice-card__text">
+                  大型案件のエンジニア人件費が先行し、支払いに窮して相談。<strong>オンライン完結でオフィスにいながら3時間で契約</strong>まで進み、本当に助かりました。
+                </p>
+              </div>
+            </article>
+
+            <article class="voice-card">
+              <div class="voice-card__profile">
+                <div class="voice-card__initial">
+                  YT
+                </div>
+
+                <p class="voice-card__job">
+                  運送・物流業/大阪府
+                </p>
+
+                <p class="voice-card__tag">
+                  初利用
+                </p>
+              </div>
+
+              <div class="voice-card__content">
+                <p class="voice-card__stars" aria-label="5つ星">
+                  ★★★★★
+                </p>
+
+                <span class="voice-card__quote" aria-hidden="true">“</span>
+
+                <p class="voice-card__text">
+                  燃料費の支払いと次の元請けからの入金までにズレが生じ利用。2社間ファクタリングだったので、<strong>取引先に知られずに資金ショートを回避</strong>できました。
+                </p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Visual -->
+    <section class="cta-visual">
+      <div class="cta-visual__inner l-container">
+
+        <img
+          class="cta-visual__person cta-visual__person--woman"
+          src="./assets/cta-woman.png"
+          alt=""
+          width="220"
+          height="300"
+        >
+
+        <div class="cta-visual__content">
+          <h2 class="cta-visual__title">
+            一時的なキャッシュの不足で、<br>
+            貴社のビジネスチャンスを逃さないために。
+          </h2>
+
+          <p class="cta-visual__text">
+            まずはご相談だけでも構いません。資金調達のプロフェッショナルが、<br>
+            貴社にとって最適な選択肢をフラットな視点でアドバイスいたします。
+          </p>
+
+          <a class="c-main-cta cta-visual__button" href="#form">
+            <span class="c-main-cta__badge">
+              簡単<br>
+              <strong>30秒</strong>
+            </span>
+
+            <span class="c-main-cta__text">
+              無料査定はこちら
+            </span>
+
+            <span class="c-main-cta__arrow" aria-hidden="true"></span>
+          </a>
+
+          <p class="cta-visual__note">
+            ※査定・審査・相談はすべて無料。手数料は買取成立時のみ。
+          </p>
+        </div>
+
+        <img
+          class="cta-visual__person cta-visual__person--man"
+          src="./assets/cta-man.png"
+          alt=""
+          width="220"
+          height="300"
+        >
+
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+      <div class="faq__inner l-container">
+        <p class="faq__en" aria-hidden="true">FAQ</p>
+
+        <h2 class="faq__title">
+          よくある<span>質問</span>
+        </h2>
+
+        <div class="faq__list">
+
+          <details class="faq-item">
+            <summary class="faq-item__question">
+              <span class="faq-item__mark faq-item__mark--question">Q</span>
+
+              <span class="faq-item__question-text">
+                赤字・税金滞納でも使えますか？
+              </span>
+
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+
+            <div class="faq-item__answer">
+              <span class="faq-item__mark faq-item__mark--answer">A</span>
+
+              <p>
+                はい。No.1は売掛先の信用力を重視した審査のため、ご自身が赤字・税金滞納・創業間もない場合でも審査通過の実績が多数あります。まずはご相談ください。
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-item__question">
+              <span class="faq-item__mark faq-item__mark--question">Q</span>
+
+              <span class="faq-item__question-text">
+                他社で断られましたが、相談できますか？
+              </span>
+
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+
+            <div class="faq-item__answer">
+              <span class="faq-item__mark faq-item__mark--answer">A</span>
+
+              <p>
+                はい、ご相談いただけます。No.1では独自の審査基準を採用しているため、他社で断られた場合でもご利用いただける可能性があります。
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-item__question">
+              <span class="faq-item__mark faq-item__mark--question">Q</span>
+
+              <span class="faq-item__question-text">
+                取引先に知られませんか？
+              </span>
+
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+
+            <div class="faq-item__answer">
+              <span class="faq-item__mark faq-item__mark--answer">A</span>
+
+              <p>
+                2社間ファクタリングでは、原則として取引先へ通知せずにご利用いただけます。詳しい契約方法については、ご相談時にご案内いたします。
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-item__question">
+              <span class="faq-item__mark faq-item__mark--question">Q</span>
+
+              <span class="faq-item__question-text">
+                個人事業主・フリーランスでも使えますか？
+              </span>
+
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+
+            <div class="faq-item__answer">
+              <span class="faq-item__mark faq-item__mark--answer">A</span>
+
+              <p>
+                はい、個人事業主やフリーランスの方もご利用いただけます。売掛債権が確認できる請求書などをご用意ください。
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-item__question">
+              <span class="faq-item__mark faq-item__mark--question">Q</span>
+
+              <span class="faq-item__question-text">
+                手数料はいつわかりますか？
+              </span>
+
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+
+            <div class="faq-item__answer">
+              <span class="faq-item__mark faq-item__mark--answer">A</span>
+
+              <p>
+                必要書類をご提出いただいた後、審査結果とあわせて手数料や買取金額をご提示します。査定や相談は無料です。
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-item__question">
+              <span class="faq-item__mark faq-item__mark--question">Q</span>
+
+              <span class="faq-item__question-text">
+                現在別のファクタリング会社を利用中ですが、乗り換えは可能ですか？
+              </span>
+
+              <span class="faq-item__icon" aria-hidden="true"></span>
+            </summary>
+
+            <div class="faq-item__answer">
+              <span class="faq-item__mark faq-item__mark--answer">A</span>
+
+              <p>
+                はい、可能です。ファクタリングは融資（借入）ではなく売掛債権の売買契約であるため、利用する会社を事業者様の希望で自由に変更することができます。多くの方が、手数料の削減や入金スピードの向上を目的に乗り換えを行っています。
+              </p>
+            </div>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-form" id="form">
+      <div class="contact-form__inner l-container">
+        <div class="contact-form__heading">
+          <p class="contact-form__sub">
+            <span>＼</span>
+            専門スタッフが迅速に対応いたします
+            <span>／</span>
+          </p>
+
+          <h2 class="contact-form__title">
+            <span>無料査定</span>お申し込みフォーム
+          </h2>
+        </div>
+
+        <div class="contact-form__box">
+          <form class="contact-form__form" action="confirm.php" method="post">
+            <div class="form-field">
+              <label class="form-field__label" for="company">
+                会社・屋号名
+                <span class="form-field__required">必須</span>
+              </label>
+
+              <input class="form-field__input" type="text" id="company" name="company" placeholder="株式会社No.1" autocomplete="organization" required>
+
+              <p class="form-field__error" id="company-error"></p>
+            </div>
+
+            <div class="form-field">
+              <label class="form-field__label" for="name">
+                お名前・ご担当者様
+                <span class="form-field__required">必須</span>
+              </label>
+
+              <input class="form-field__input" type="text" id="name" name="name" placeholder="山田太郎" autocomplete="name" required>
+
+              <p class="form-field__error" id="name-error"></p>
+            </div>
+
+            <div class="form-field">
+              <label class="form-field__label" for="tel">
+                電話番号
+                <span class="form-field__required">必須</span>
+              </label>
+
+              <input class="form-field__input" type="tel" id="tel" name="tel" placeholder="03-0000-0000" autocomplete="tel" inputmode="tel" pattern="[0-9０-９\-ー－＋+()（） ]{10,20}" required>
+
+              <p class="form-field__error" id="tel-error"></p>
+            </div>
+
+            <div class="form-field">
+              <label class="form-field__label" for="email">
+                メールアドレス
+                <span class="form-field__required">必須</span>
+              </label>
+
+              <input class="form-field__input" type="email" id="email" name="email" placeholder="example@no1.co.jp" autocomplete="email" inputmode="email" required>
+
+              <p class="form-field__error" id="email-error"></p>
+            </div>
+
+            <div class="form-field">
+              <label class="form-field__label" for="message">
+                自由記入
+                <span class="form-field__optional">任意</span>
+              </label>
+
+              <textarea
+                class="form-field__textarea"
+                id="message"
+                name="message"
+                placeholder="ご質問やご要望があればご記入ください。"
+              ></textarea>
+            </div>
+
+            <button class="contact-form__submit" type="submit">
+              <span>無料で査定を申し込む</span>
+              <span class="contact-form__submit-arrow" aria-hidden="true"></span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer__inner l-container">
+        <a class="footer__logo" href="#" aria-label="株式会社No.1 トップへ">
+          <img
+            src="./assets/logo.png"
+            alt="株式会社No.1"
+            width="320"
+            height="80"
+          >
+        </a>
+
+        <p class="footer__description">
+          ファクタリング・資金調達の成約率・他社から乗り換え実績No.1
+        </p>
+
+        <nav class="footer__nav" aria-label="フッターナビゲーション">
+          <a href="company.html">会社概要</a>
+          <a href="#">プライバシーポリシー</a>
+          <a href="#form">お問い合わせ</a>
+        </nav>
+
+        <div class="footer__info">
+          <p>
+            DXマーク認証付与事業者
+          </p>
+
+          <p>
+            受付時間：平日 9:00〜19:00（土日祝休）
+          </p>
+
+          <p class="footer__copyright">
+            © 2026 株式会社No.1 All Rights Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
